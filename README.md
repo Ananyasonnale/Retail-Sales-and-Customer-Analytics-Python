@@ -139,6 +139,44 @@ RFM analysis helps identify valuable customer groups and supports targeted marke
 
 ![Loss Making Products](top_10_loss_making_products.png)
 
+
+### Monthly Profit Trend
+
+![Monthly Profit Trend](05_Monthly_Profit_Trend.png)
+
+### Customer Segment Performance
+
+![Customer Segment Performance](10_Customer_Segment_Performance.png)
+
+### Shipping Mode Performance
+
+![Shipping Mode Performance](12_Shipping_Mode_Performance.png)
+
+### Top 10 Products
+
+![Top 10 Products](13_Top_10_Products.png)
+
+### Category and Region Profitability
+
+![Category Region Profitability](category_region_profitability.png)
+
+### Customer Revenue Contribution
+
+![Customer Revenue Contribution](customer_revenue_contribution.png)
+
+### Discount Risk Analysis
+
+![Discount Risk Analysis](discount_risk_analysis.png)
+
+### Top 10 Customer Performance
+
+![Top 10 Customer Performance](Top_10_Customer_Performance.png)
+
+### Transaction Profitability Distribution
+
+![Transaction Profitability](transaction_profitability_distribution.png)
+
+
 ## Key Business Insights
 
 - Sales and profitability vary across products, categories, and geographical regions.
